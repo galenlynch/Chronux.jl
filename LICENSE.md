@@ -1,10 +1,11 @@
-The Chronux.jl package is licensed under the GNU Public License, Version 2.0+:
+The Chronux.jl package is licensed under the GNU Public License, Version 2.0:
 
-> Copyright (c) 2018: Galen Lynch.
+> Original Work Copyright (c) 2010: Partha Mitra, Samar Mehta, Jayant 
+> Kulkami, Peter Andrews, and Hemant Bokil
+> Modified work Copyright (c) 2018 Galen Lynch
 > This program is free software; you can redistribute it and/or modify
-> it under the terms of the GNU General Public License as published by
-> the Free Software Foundation; either version 2 of the License, or
-> (at your option) any later version.
+> it under the terms of the GNU General Public License version 2 as 
+> published by the Free Software Foundation.
 >
 > This program is distributed in the hope that it will be useful,
 > but WITHOUT ANY WARRANTY; without even the implied warranty of

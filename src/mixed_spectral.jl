@@ -8,10 +8,9 @@ function make_spectral_lines(
         ArgumentError("freqs and phasors must be same length")
     )
     n = length(timebasis)
-    tones = Vector{Vector{T}}(nt)
+    tones = zeros(T, n)
     for i in 1:nt
-        tones[i] = Vector{T}(n)
-        _reconstr!(tones[i], freqs[i], phasors[i], timebasis)
+        _reconstr!(tones, freqs[i], phasors[i], timebasis)
     end
     tones
 end

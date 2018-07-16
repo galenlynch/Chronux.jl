@@ -1,7 +1,7 @@
 function reconstr(
     freq::Real, phasor::Complex{T}, timebasis::AbstractVector
 ) where T<:Number
-    out = Vector{T}(length(timebasis))
+    out = zeros(T, length(timebasis))
     _reconstr!(out, freq, phasor, timebasis)
     out
 end
@@ -25,7 +25,7 @@ function _reconstr!(
     amp = abs(phasor)
     phase = angle(phasor)
     @inbounds @simd for i in 1:length(out)
-        out[i] = amp * cos.(2 * pi * freq * timebasis[i] + phase)
+        out[i] += amp * cos.(2 * pi * freq * timebasis[i] + phase)
     end
     nothing
 end

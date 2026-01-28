@@ -25,11 +25,11 @@ function fit_spectral_lines(
 ) where T<:Real
     ns = length(s)
     window = validate_or_make_tapers(window, ns, ntapers, nw, fs)
-    ntapers = typeof(ntapers)(size(window, w))
+    ntapers = typeof(ntapers)(size(window, 2))
     nfreq = div(nfft, 2) + 1
 
     input = zeros(fftintype(T), nfft)
-    sfft = Array{fftouttype(T)}(nfreq, ntapers)
+    sfft = Array{fftouttype(T)}(undef, nfreq, ntapers)
     fits = zeros(fftouttype(T), nfreq)
     f_log = zeros(Float32, nfreq)
 

@@ -1,7 +1,7 @@
-# Chronux
+# Chronux [![Stable](https://img.shields.io/badge/docs-stable-blue.svg)](https://galenlynch.github.io/Chronux.jl/stable/) [![Dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://galenlynch.github.io/Chronux.jl/dev/) [![Build Status](https://github.com/galenlynch/Chronux.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/galenlynch/Chronux.jl/actions/workflows/CI.yml?query=branch%3Amain) [![Coverage](https://codecov.io/gh/galenlynch/Chronux.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/galenlynch/Chronux.jl)
 
-[![Build Status](https://travis-ci.org/galenlynch/Chronux.jl.svg?branch=master)](https://travis-ci.org/galenlynch/Chronux.jl)
+ Chronux-like functions in Julia
 
-[![Coverage Status](https://coveralls.io/repos/galenlynch/Chronux.jl/badge.svg?branch=master&service=github)](https://coveralls.io/github/galenlynch/Chronux.jl?branch=master)
+## Citing
 
-[![codecov.io](http://codecov.io/github/galenlynch/Chronux.jl/coverage.svg?branch=master)](http://codecov.io/github/galenlynch/Chronux.jl?branch=master)
+See [`CITATION.bib`](CITATION.bib) for the relevant reference(s).

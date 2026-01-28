@@ -1,6 +1,8 @@
 module Chronux
 
-using DSP, StatsFuns, Missings
+using DSP: DSP, dpss, fftintype, fftouttype, freq, nextfastfft
+using FFTW: FFTW, plan_rfft
+using StatsFuns: StatsFuns, fdistlogccdf
 
 export
     fit_spectral_lines

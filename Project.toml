@@ -1,6 +1,6 @@
 name = "Chronux"
 uuid = "22e6403b-b5c1-5b07-bdd0-e10e94a3d1a8"
-version = "0.1.0"
+version = "0.1.1"
 authors = ["Galen Lynch <galen@galenlynch.com>"]
 
 [deps]
